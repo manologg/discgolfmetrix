@@ -100,10 +100,7 @@ function showScoringReminderAlert() {
 
 /* MAIN */
 
-console.log('loadCss();');
 loadCss();
-
-console.log('fixIcons();');
 fixIcons();
 const onlyFuture = (typeof showOnlyFutureSubcompetitions !== "undefined") && showOnlyFutureSubcompetitions; // default: show all
 if (typeof SHOW_SUBCOMPETITIONS_REGEX !== 'undefined') {
@@ -113,10 +110,7 @@ else {
  SHOW_SUBCOMPETITIONS_REGEX = /.*/;
  console.log('[discgolfmetrix.js - default] No regex for filtering subcompetitions was set');
 }
-console.log('loadSubcompetitionButtons();');
 loadSubcompetitionButtons(onlyFuture);
-
-console.log('showScoringReminderAlert();');
 showScoringReminderAlert();
 
 $(".breadcrumbs").hide();
