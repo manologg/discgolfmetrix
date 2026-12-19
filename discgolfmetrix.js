@@ -58,9 +58,12 @@ function loadSubcompetitionButtons(onlyFuture) {
                             sortNextTournaments();
                         }
             };
-            
-            if (response.Competition.Events || response.Competition.SubCompetitions) {
+
+            if (response?.Competition?.Events || response?.Competition?.SubCompetitions) {
                 $(".main-header .main-title").after("<div id='subcompetitions'/>");
+            }
+            else {
+                console.log("Something is null here:", response);
             }
             response.Competition.Events?.forEach(function(event){
                 $.ajax({
