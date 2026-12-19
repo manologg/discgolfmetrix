@@ -61,6 +61,7 @@ function loadSubcompetitionButtons(onlyFuture) {
 
             if (response?.Errors?.length) {
                 console.log("Error while fetching competition:", response);
+                return;
             }
             
             if (response?.Competition?.Events || response?.Competition?.SubCompetitions) {
